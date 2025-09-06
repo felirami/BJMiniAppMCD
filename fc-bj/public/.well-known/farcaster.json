@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "name": "FC BJ - Blackjack Mini App",
+  "description": "A Farcaster Mini App for playing Blackjack with friends",
+  "icon": "/icon-512.png",
+  "screenshots": [
+    {
+      "src": "/screenshot-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["games", "entertainment"],
+  "theme_color": "#1a1a1a",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "permissions": [
+    "farcaster:read",
+    "farcaster:write"
+  ],
+  "auth": {
+    "methods": ["quick_auth", "siwf"]
+  },
+  "features": [
+    "wallet_connect",
+    "profile_display",
+    "game_state"
+  ]
+}
